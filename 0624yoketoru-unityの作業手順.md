@@ -66,4 +66,5 @@ public class TitleManager : MonoBehaviour {
 	}
 }
 ```
+同様にして、Game, GameOver, Clearシーンにも、遷移を実装する。
 
